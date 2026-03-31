@@ -54,3 +54,7 @@ $$
 
 -- 1.3 Faça uma pesquisa sobre o anti-pattern chamado RBAR - Row By Agonizing Row.
 -- Explique com suas palavras do que se trata.
+-- Se trata basicamente de cenários em que faça iteração linha a linha de uma tabela, ao invés de executar
+-- um comando SQL padrão para trabalhar com várias linhas de uma vez, é de certa forma fazer o mal uso, já que
+-- acaba com o desempenho. O SQL foi feito para trabalhar com grandes volumes, e ir linha a linha acaba com o desempenho,
+-- aumenta o uso de recursos, e deixa bem lento, dando a "agonia" do termo.
